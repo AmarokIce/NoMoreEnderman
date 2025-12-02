@@ -1,0 +1,5 @@
+name: NoMoreEnderman
+version: 1.0.0
+main: club.someoneice.nomoreenderman.Main
+author: AmarokIce
+load: STARTUP
